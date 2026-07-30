@@ -4,7 +4,7 @@ const products = [
     image: "img/mang juan.jpg",
   },
   {
-    id: 2, name: "Piatos", category: "Snacks", price: 15, stock: 15,
+    id: 2, name: "Piattos", category: "Snacks", price: 15, stock: 15,
     image: "img/piatos.jpg",
   },
   {
