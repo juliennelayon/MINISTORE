@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Store Header ===== -->
+  <header class="store-header">
+    <h1>🛒 Julyen's Mini Store</h1>
+  </header>
+
+  <!-- ===== Toolbar: Search / Filter / Sort ===== -->
+  <section class="toolbar">
+    <input
+      type="text"
+      id="search-input"
+      class="toolbar-input"
+      placeholder="Search products..."
+    />
+
+    <select id="category-filter" class="toolbar-select">
+      <option value="all">All Categories</option>
+      <option value="Snacks">Snacks</option>
+      <option value="Dry Goods">Dry Goods</option>
+      <option value="Drinks">Beverages</option>
+    </select>
+
+    <select id="sort-select" class="toolbar-select">
+      <option value="default">Sort By</option>
+      <option value="name-asc">Name A–Z</option>
+      <option value="name-desc">Name Z–A</option>
+      <option value="price-asc">Price Low–High</option>
+      <option value="price-desc">Price High–Low</option>
+    </select>
+  </section>
+
+  <!-- ===== Main Layout ===== -->
+  <main class="store-layout">
+
+    <!-- Product List -->
+    <section class="product-section">
+      <h2>Products</h2>
+      <div id="product-list" class="product-list">
+        <!--  Product cards are generated dynamically by renderProducts() -->
+      </div>
+    </section>
+
+    <!-- Shopping Cart + Receipt -->
+    <aside class="cart-section">
+      <h2 id="cart-heading">Cart (0 items)</h2>
+
+      <div id="cart-items" class="cart-items">
+      </div>
+
+      <button id="clear-cart-btn" class="btn btn-clear">Clear Cart</button>
+
+      <div id="shipping-message" class="shipping-message"></div>
+
+      <div class="receipt">
+        <h3>Receipt</h3>
+        <p>Total Items: <span id="receipt-items">0</span></p>
+        <p>Subtotal: ₱<span id="receipt-subtotal">0.00</span></p>
+        <p>Shipping Fee: ₱<span id="receipt-shipping">0.00</span></p>
+        <p class="grand-total">Grand Total: ₱<span id="receipt-total">0.00</span></p>
+      </div>
+    </aside>
+
+  </main>
+
+  <!--  Notification Toast -->
+  <div id="notification" class="notification hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
