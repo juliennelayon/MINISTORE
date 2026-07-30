@@ -835,4 +835,5 @@ Requirements:
 * Ensure the code is beginner-friendly, readable, maintainable, and fully functional without external libraries or frameworks.
 
 
-# So far ganahan ko sa pag improvised ni ai sa ako prompt but nakalimot ko ug specify and thats my mistake sir 
+# So far ganahan ko sa pag improvised ni ai sa ako prompt but nakalimot ko ug specify about unsa ang store and thats my mistake ,so gipadayon nalang nako gipang ilisan nalang nako
+
